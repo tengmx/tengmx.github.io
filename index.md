@@ -10,6 +10,7 @@ multi-omics datasets into biomedical insights </p>
 <h4>Lab News</h4>
 
 <div class="news-box" markdown="1">
+- <span class="date">2026.11</span> Our work on [the role of EBNA2 in altering host 3D genome](https://doi.org/10.1093/nar/gkag1286) was published in *Nucleic Acids Res*.
 - <span class="date">2025.12</span> Our work on [population clonal hematopoiesis variants](https://doi.org/10.1186/s40246-025-00847-1) was published in *Hum Genomics*.
 - <span class="date">2025.09</span> Our work on [clonal hematopoiesis variant filtering](https://doi.org/10.1093/bioinformatics/btaf522) was published in *Bioinformatics*.
 - <span class="date">2025.01</span> Our work on [mechanisms of EBV rewiring host chromatin](https://doi.org/10.1038/s44319-024-00357-6) was published in *EMBO Rep*.

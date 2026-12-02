@@ -10,6 +10,13 @@ title: Journal Articles
 
 ###### 2026
 
+- Viral hijacking of the host 3D genome establishes a pro-tumorigenic
+  program. <br>
+  <span class="pub-authors">Lyu L, Ding W, Li Q, Wang Q, **Liu X**,
+  Luo M, Li X, **Teng M**<sup>$</sup>, Wang C<sup>$</sup>.</span><br>
+  [PubMed](https://pubmed.ncbi.nlm.nih.gov/43107798/)
+  | [*Nucleic Acids Res*](https://doi.org/10.1093/nar/gkag1286)
+
 - Treatment with the Nox1/4 inhibitor Setanaxib ameliorates cardiac
   function in mouse models of Duchenne muscular dystrophy. <br> 
   <span class="pub-authors">Deng R, De Oliveira Silva T, **Liu X**,
